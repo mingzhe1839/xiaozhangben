@@ -1,0 +1,14 @@
+*.apk
+deliverables/*.apk
+online/build/
+online/.dart_tool/
+online/.flutter-plugins
+online/.flutter-plugins-dependencies
+online/android/.gradle/
+online/android/local.properties
+online/android/captures/
+.DS_Store
+Thumbs.db
+*.jks
+*.keystore
+online/android/key.properties
